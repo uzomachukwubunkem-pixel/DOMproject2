@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="Stylesheet" href="./style.css"/>
+    <title>Color Changer</title>
+   
+</head>
+<body>
+    <div class="container">
+        <h1>Color Changer</h1>
+        <p class="subtitle">Click the button to generate a random color. Each color you generate will be saved in the history below for easy access.</p>
+        
+        <div id="color-box">
+            <div class="color-info" id="current-color">#3498DB</div>
+        </div>
+        
+        <button id="change-color-btn">Change Color</button>
+        
+        <div class="counter">Colors generated: <span id="color-count">0</span></div>
+        
+        <div class="color-history">
+            <h2>Color History</h2>
+            <div class="history-container" id="history-container">
+                <!-- Color history will be generated here -->
+            </div>
+            <p style="text-align: center; color: #7f8c8d; font-size: 0.9rem;">Click on any color from history to apply it.</p>
+        </div>
+    </div>
+    
+    <div class="instructions">
+        <h3>How It Works</h3>
+        <p>1. Click the "Change Color" button to generate a random color.</p>
+        <p>2. The color box will update with the new color and its hex code.</p>
+        <p>3. Each new color is added to the history section.</p>
+        <p>4. Click on any color in the history to reapply it to the color box.</p>
+        <p>5. The counter shows how many colors you've generated in this session.</p>
+    </div>
+
+
+    <script src="./index.js"></script>
+</body>
+</html>
